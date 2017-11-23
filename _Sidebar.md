@@ -1,5 +1,5 @@
 * [[Home]]
-* [[UML Diagrams]]
+* [[UML Diagrams]]  
   * [Class](https://github.com/MadeWithPaper/Simternship/wiki/UML-Class-diagram)
   * [Activity](https://github.com/MadeWithPaper/Simternship/wiki/UML-Activity-diagram)
   * [State](https://github.com/MadeWithPaper/Simternship/wiki/UML-State-Diagrams)
