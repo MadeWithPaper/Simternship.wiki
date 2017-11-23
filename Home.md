@@ -1,4 +1,6 @@
 Welcome to the Simternship wiki!
 
-UML State Diagrams
-![](file:///home/jacky/Downloads/UML1.jpeg)
+UML Class diagram
+UML Activity diagrams
+UML State diagrams
+UML Deployment/component diagram
