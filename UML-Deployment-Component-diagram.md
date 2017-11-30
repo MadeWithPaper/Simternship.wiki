@@ -1,12 +1,14 @@
+***
 Component diagram
 ***   
 ![](https://user-images.githubusercontent.com/25400155/33229470-64ed0f6e-d184-11e7-8584-3b429a8399ce.png)   
+***
 Deployment diagram    
 ***  
 ![](https://user-images.githubusercontent.com/25400155/33229481-855a5e1e-d184-11e7-9d2a-bdbf9a8c5611.png) 
-
+***
 Written Explanation:
-
+***
 Addressing NFR (B, D,E)
 Reliability (in terms of availability, fault tolerance, or recoverability)
 
