@@ -1,6 +1,6 @@
 Welcome to the Simternship wiki!
 
-blah blah blah
+A simulation game in which users can go through a series of career fairs and seek out an internship with a company.
 
 For more detail about the project, see the links below or navigate via the side menu  
 [UML Class diagram](https://github.com/MadeWithPaper/Simternship/wiki/UML-Class-diagram)   
