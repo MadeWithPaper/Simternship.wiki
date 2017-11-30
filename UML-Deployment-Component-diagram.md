@@ -1,7 +1,7 @@
 ***
 Component diagram
 ***   
-![](https://user-images.githubusercontent.com/25400155/33229470-64ed0f6e-d184-11e7-8584-3b429a8399ce.png)   
+![](https://user-images.githubusercontent.com/25400155/33411727-0e056758-d53c-11e7-87d3-079f9dc14987.png)   
 ***
 Deployment diagram    
 ***  
