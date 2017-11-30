@@ -1,1 +1,1 @@
-foo
+![](https://user-images.githubusercontent.com/25400155/33409075-642a7ff0-d52e-11e7-9c74-9859218be24c.png)
