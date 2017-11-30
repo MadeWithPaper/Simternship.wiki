@@ -1,4 +1,8 @@
 ***
+Software Architecture
+***
+![](https://user-images.githubusercontent.com/25400155/33411844-b1a9a4aa-d53c-11e7-9935-bb503441f278.png)
+***
 Component diagram
 ***   
 ![](https://user-images.githubusercontent.com/25400155/33411727-0e056758-d53c-11e7-87d3-079f9dc14987.png)   
