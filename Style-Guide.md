@@ -1,4 +1,4 @@
-#Style Guide
+# Style Guide
 * 3 space indentation
 * Indentation brackets
 * Camel Case
